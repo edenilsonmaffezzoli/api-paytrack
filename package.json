@@ -1,0 +1,12 @@
+{
+  "name": "paytrack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "sqlite3": "^5.1.7"
+  }
+}
