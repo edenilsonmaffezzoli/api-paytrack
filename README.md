@@ -11,7 +11,7 @@ Este projeto busca usuários da API `randomuser.me`, salva no banco SQLite local
 ## Instalação
 
 1. Abra um terminal na pasta do projeto:
-   - `c:\Edenilson\paytrack`
+   - `..\paytrack`
 2. Instale as dependências:
 
 ```bash
@@ -37,7 +37,7 @@ node index.js
 ## Onde visualizar o relatório
 
 - Após a execução, abra o arquivo:
-  - `c:\Edenilson\paytrack\relatorio.txt`
+  - `..\paytrack\relatorio.txt`
 
 Ele mostra:
 - `Processados`: total de usuários retornados pela API
@@ -45,7 +45,4 @@ Ele mostra:
 - `Atualizados`: registros já existentes (mesmo e-mail) que foram atualizados
 - `Ignorados`: usuários menores de idade que não são processados
 
-## Observações
 
-- O banco local é criado/atualizado em `c:\Edenilson\paytrack\database.sqlite`.
-- Rodadas consecutivas podem mostrar `Atualizados` > 0 quando os mesmos e-mails reaparecem.
